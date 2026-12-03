@@ -1,5 +1,4 @@
-cmake_minimum_required(VERSION 3.11)
-
+cmake_minimum_required(VERSION 3.20)
 project(husarion_gz_worlds)
 
 find_package(ament_cmake REQUIRED)
@@ -12,4 +11,5 @@ install(DIRECTORY config launch models worlds maps
 ament_environment_hooks(
   "${CMAKE_CURRENT_SOURCE_DIR}/env-hooks/${PROJECT_NAME}.sh.in"
   "${CMAKE_CURRENT_SOURCE_DIR}/env-hooks/${PROJECT_NAME}.dsv.in")
+
 ament_package()
