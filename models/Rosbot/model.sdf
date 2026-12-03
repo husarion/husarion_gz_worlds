@@ -59,9 +59,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>top_cover</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name='top_cover'>
       <pose>0 0 0.075 0 0 0</pose>
@@ -207,7 +204,7 @@
     </joint>
 
     <link name="front_right_wheel">
-      <pose>0.053 -0.11 0.02 0 0</pose>
+      <pose>0.053 -0.11 0.02 0 0 0</pose>
       <gravity>1</gravity>
       <self_collide>0</self_collide>
       <kinematic>0</kinematic>
@@ -335,7 +332,7 @@
 
 
     <link name="rear_right_wheel">
-      <pose>-0.053 -0.11 0.02 0 0</pose>
+      <pose>-0.053 -0.11 0.02 0 0 0</pose>
       <gravity>1</gravity>
       <self_collide>0</self_collide>
       <kinematic>0</kinematic>
@@ -407,9 +404,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>camera_link</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="camera_link">
       <gravity>0</gravity>
@@ -494,9 +488,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>laser_link</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="laser_link">
       <gravity>0</gravity>
@@ -582,9 +573,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>range_fl</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="range_fl">
       <gravity>0</gravity>
@@ -640,9 +628,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>range_fr</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="range_fr">
       <gravity>0</gravity>
@@ -698,9 +683,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>range_rr</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="range_rr">
       <gravity>0</gravity>
@@ -756,9 +738,6 @@
       <pose>0 0 0 0 0 0</pose>
       <child>range_rl</child>
       <parent>base_link</parent>
-      <axis>
-        <xyz>0 0 0</xyz>
-      </axis>
     </joint>
     <link name="range_rl">
       <gravity>0</gravity>
